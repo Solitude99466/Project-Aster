@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Project Asterism</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ===================================== -->
+    <!-- 星空背景 -->
+    <!-- ===================================== -->
+
+    <canvas id="starCanvas"></canvas>
+
+    <!-- ===================================== -->
+    <!-- 背景渐变 -->
+    <!-- ===================================== -->
+
+    <div id="overlay"></div>
+
+    <!-- ===================================== -->
+    <!-- 鼠标粒子 -->
+    <!-- ===================================== -->
+
+    <div id="particleLayer"></div>
+
+    <!-- ===================================== -->
+    <!-- 游戏背景层 -->
+    <!-- ===================================== -->
+
+    <div id="backgroundLayer"></div>
+
+    <!-- ===================================== -->
+    <!-- 特效层 -->
+    <!-- ===================================== -->
+
+    <div id="effectLayer"></div>
+
+    <!-- ===================================== -->
+    <!-- 游戏内容 -->
+    <!-- ===================================== -->
+
+    <main id="game">
+
+        <!-- ============================ -->
+        <!-- Launcher -->
+        <!-- ============================ -->
+
+        <section id="launcher">
+
+            <div class="launcherBox">
+
+                <div class="logoGlow"></div>
+
+                <h1>
+
+                    PROJECT ASTERISM
+
+                </h1>
+
+                <p class="subtitle">
+
+                    A Birthday Journey
+
+                </p>
+
+                <div class="line"></div>
+
+                <div id="press">
+
+                    Press Any Key
+
+                </div>
+
+                <div class="version">
+
+                    Version 1.0
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ============================ -->
+        <!-- Boot -->
+        <!-- ============================ -->
+
+        <section
+            id="boot"
+            class="hidden">
+
+        </section>
+
+        <!-- ============================ -->
+        <!-- Story -->
+        <!-- ============================ -->
+
+        <section
+            id="story"
+            class="hidden">
+
+        </section>
+
+        <!-- ============================ -->
+        <!-- Chapter -->
+        <!-- ============================ -->
+
+        <section
+            id="chapter"
+            class="hidden">
+
+        </section>
+
+        <!-- ============================ -->
+        <!-- Ending -->
+        <!-- ============================ -->
+
+        <section
+            id="ending"
+            class="hidden">
+
+        </section>
+
+        <!-- ============================ -->
+        <!-- Credits -->
+        <!-- ============================ -->
+
+        <section
+            id="credits"
+            class="hidden">
+
+        </section>
+
+    </main>
+
+    <!-- ===================================== -->
+    <!-- UI -->
+    <!-- ===================================== -->
+
+    <div id="ui">
+
+        <div id="skipButton">
+
+            Skip
+
+        </div>
+
+        <div id="hint">
+
+        </div>
+
+    </div>
+
+    <!-- ===================================== -->
+    <!-- Audio -->
+    <!-- ===================================== -->
+
+    <audio
+        id="bgm"
+        loop>
+
+        <source
+            src="assets/bgm/main.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <!-- ===================================== -->
+    <!-- Script -->
+    <!-- ===================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
